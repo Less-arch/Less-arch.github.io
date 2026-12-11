@@ -46,7 +46,7 @@ body {
     margin-bottom: 20px;
     height: 450px;
     background-color: #19100F;
-    background-image: url(/img/img/images/banner-bg.jpg);
+    background-image: url(images/banner-bg.jpg);
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
@@ -172,7 +172,7 @@ body {
     text-align: center;
     color: #fff;
     background-color: #19100F;
-    background-image: url(/img/img/images/discount-img.jpg);
+    background-image: url(images/discount-img.jpg);
     background-size: cover;
     background-position: center center;
 }
@@ -279,7 +279,7 @@ textarea.field {
     margin-top: 30px;
     color: #fff;
     background-color: #19100F;
-    background-image: url(/img/img/images/footer-img.jpg);
+    background-image: url(images/footer-img.jpg);
     background-size: cover;
     background-position: center center;
 }
